@@ -1,4 +1,4 @@
-"""Build a text-only override from the current MO2 record winners."""
+"""Build a tutorial and perk override from the current MO2 record winners."""
 from datetime import datetime
 from hashlib import sha256
 from io import BytesIO
@@ -15,7 +15,7 @@ PROFILE = MO / "profiles" / os.environ["HELP_PROFILE"]
 DATA = Path(os.environ["HELP_DATA"])
 BUILD = ROOT / "build"
 PLUGIN = "HorizonHelpCN.esp"
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 MOD = "地平线帮助与教程修订-HorizonHelpCN"
 DEST = MO / "mods" / MOD
 OUT = BUILD / "package" / PLUGIN
@@ -103,8 +103,10 @@ def level_data(local, masters, parts):
         slot = value[offset + 3]
         return value[:offset + 3] + bytes([slots.index(masters[slot])]) + value[offset + 4:]
 
+    # The signature above pins the source field order, excluding DESC.
+    # Apply the four HorizonHelpCN_Tweaks edits after master relocation.
     data = bytearray()
-    for tag, value in parts:
+    for index, (tag, value) in enumerate(parts):
         if tag == b"DESC":
             value = ztext(text)
         elif tag == b"FULL" and masters == ["fallout4.esm"]:
@@ -119,6 +121,19 @@ def level_data(local, masters, parts):
             elif tag == b"CTDA" and value[15]:
                 require(struct.unpack_from("<H", value, 8)[0] == 74, editor)
                 value = relocate(value, 12)
+        if editor == "Gunslinger03" and index in (9, 10):
+            # Remove the condition group excluding owners of Gunslinger04.
+            require(tag == (b"PRKC" if index == 9 else b"CTDA"), editor)
+            continue
+        if editor == "Awareness" and tag == b"NNAM":
+            continue  # Disconnect rank II without deleting its form.
+        if editor == "AnimalFriend02" and index == 19:
+            require(tag == b"CTDA" and value[12:16] == pack("<I", 0x1D2450), editor)
+            rank4 = OUTPUT_MASTERS.index("Z_Horizon.esp") << 24 | 0x1249EB
+            value = value[:12] + pack("<I", rank4) + value[16:]
+        if editor == "IdiotSavant02" and index == 92:
+            require(tag == b"CTDA" and value[0] == 0 and value[4:8] == pack("<f", 9), editor)
+            value = b"\x60" + value[1:]  # INT >= 9
         data += sub(tag, value)
     return data
 

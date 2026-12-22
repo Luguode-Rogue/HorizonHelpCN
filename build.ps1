@@ -1,9 +1,9 @@
 param(
     [switch] $Install,
-    [string] $ProfileName = $env:MO2_PROFILE,
+    [string] $ProfileName = '生存大修v1.57',
     [string] $GameData = $env:FO4_DATA,
     [string] $Python = "$env:USERPROFILE\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe",
-    [string] $Xmake = "$PSScriptRoot\..\..\_tps_dev\xmake\xmake\xmake.exe"
+    [string] $Xmake = "$PSScriptRoot\..\..\tools\xmake\xmake.exe"
 )
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $true

@@ -1,5 +1,5 @@
 set_project("HorizonHelpCN")
-set_version("1.1.0")
+set_version("1.1.1")
 target("HorizonHelpCN")
     set_kind("phony")
     on_build(function ()

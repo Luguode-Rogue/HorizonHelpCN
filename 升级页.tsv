@@ -21,8 +21,8 @@ fallout4.esm	04B256	Armorer03	锻甲师Ⅲ	“裁缝”熟练度加成提高至6
 fallout4.esm	1797EA	Armorer04	锻甲师Ⅳ	“裁缝”熟练度加成提高至80点，不同材质的护甲也能混修了。	eaf79020e0da01bee8c30d01b18a3504520948f8aa72599656f58cf87d0a1c00
 z_horizon.esp	124C71	Armorer05	锻甲师Ⅴ	“裁缝”熟练度加成提高至100点。	e9d2eba80ff7fabe1470b313d64f7335c28308b33eef97a7f94810da05a43b0f
 fallout4.esm	04B253	Blacksmith01	铁匠Ⅰ	趁热打铁！“锻造”熟练度+20，可改造护甲和近战武器、维修动力装甲，并混修同类近战武器。	aa512998c00c666ddc46e9df6ab3db1de7acd053298d224f2e420288130a3282
-fallout4.esm	04B26A	Blacksmith02	铁匠Ⅱ	“锻造”熟练度加成提高至40点。“科学”达到40点时，可维修T-51动力装甲。	e763c9423c3453dbd05f00c072ec8afc43a2df6d0fd4341618bbb47a323209ed
-fallout4.esm	0264D8	Blacksmith03	铁匠Ⅲ	“锻造”熟练度加成提高至60点，可混修各类近战武器。“科学”达到60点时，可维修T-60动力装甲。	2a2181cc369a3a9a35399f482bce2cbc8522415d4d55c8e3f3516e2b5d1ea826
+fallout4.esm	04B26A	Blacksmith02	铁匠Ⅱ	“锻造”熟练度加成提高至40点。“科学”达到40点时，可维修T-60动力装甲。	e763c9423c3453dbd05f00c072ec8afc43a2df6d0fd4341618bbb47a323209ed
+fallout4.esm	0264D8	Blacksmith03	铁匠Ⅲ	“锻造”熟练度加成提高至60点，可混修各类近战武器。“科学”达到60点时，可维修T-51动力装甲。	2a2181cc369a3a9a35399f482bce2cbc8522415d4d55c8e3f3516e2b5d1ea826
 z_horizon.esp	1231EE	Blacksmith04	铁匠Ⅳ	“锻造”熟练度加成提高至80点。“科学”达到80点时，可维修X-01动力装甲。	1c3a75b71fa01a01a53e617ac0e19762108bece58d8e6fd8a9076bd1057c4b31
 z_horizon.esp	124C70	Blacksmith05	铁匠Ⅴ	“锻造”熟练度加成提高至100点。“科学”达到100点时，可维修X-02和地狱火动力装甲。	65012ebfc20323b9e61e7da407be3e76b6a8555aa94ef4e5bdbdc8eabc2dbe60
 fallout4.esm	04A0D6	HeavyGunner01	突击队Ⅰ	身经百战，什么武器都难不倒你！练习各类武器时，熟练度增长加快20%。	cc77d5a7c7a9f3bcc2f5485b289a4211cb6a013d6d9fbe76cacfd070955d4b78
@@ -68,7 +68,7 @@ fallout4.esm	04C925	DemolitionExpert03	爆破专家Ⅲ	“爆烈”熟练度加�
 fallout4.esm	065E13	DemolitionExpert04	爆破专家Ⅳ	“爆烈”熟练度加成提高至80点，爆炸范围和爆炸造成的部位伤害各增加15%。	87ba8f098633b2a693dfdb18fef6bae1786ded3def4a9dff6f6cfc9147a064a3
 z_horizon.esp	12520D	DemolitionExpert05	爆破专家Ⅴ	“爆烈”熟练度加成提高至100点，爆炸范围和爆炸造成的部位伤害各再增加15%。	b6d2ddfa1db439f64345ca8a95bcd31027da9b5784128134bea01c550f894efc
 fallout4.esm	04C93B	NightPerson01	夜猫子Ⅰ	你是夜行动物！晚上6点至次日早上6点，智力和感知各增加2点。	90a421d0d3276cf5a9784f9282362e2e58617252e1aa6a7cc9e6980eb7c4bb7d
-fallout4.esm	1D2495	NightPerson02	夜猫子Ⅱ	夜间智力和感知加成各提高至3点。开启夜视后，在昏暗的室内或夜间的室外即可看清周围。	50bd15bf08ecdc35af422aef32b7fe2f76e0bb5000d981fda98e30ad62c6bbbe
+fallout4.esm	1D2495	NightPerson02	夜猫子Ⅱ	夜间智力和感知加成各提高至3点。开启夜视后，在昏暗的室内或夜间的室外即可看清周围。(可在化学工作台的药物里制作切换夜视的药剂)	50bd15bf08ecdc35af422aef32b7fe2f76e0bb5000d981fda98e30ad62c6bbbe
 fallout4.esm	0CA99D	Refractor01	技术专家Ⅰ	“回收”熟练度+20，“工程”熟练度+5。可在野外拆解物品，更容易从机器人和合成人身上找到零件。	8c5324ee9ae383aa2c6f5484529286462a81cf982c59d67ab56f333be879bb13
 fallout4.esm	0CA99E	Refractor02	技术专家Ⅱ	“回收”和“工程”熟练度加成分别提高至40点和10点。开启物品高亮时，显示范围扩大100。	62497bf0d8680f6231d8ffd32516d4428b17eaaf74b540849769263e6e5230bb
 fallout4.esm	04C92A	Sniper01	狙击手Ⅰ	带镜的非自动武器有5%的机会使敌人失衡，重型武器除外。V.A.T.S.爆头命中率另加5%，不含手枪、霰弹枪和重型武器。	933439102978b31c5941a042343ed21c5d397bcc0d80c3519cbd0eed02070e7a
@@ -145,7 +145,7 @@ z_horizon.esp	1223A8	AttackDog04	攻击犬 IV	犬类基础伤害加成提高至1
 z_horizon.esp	124BBE	AttackDog05	攻击犬 V	召唤延长至40分钟。拥有训犬师专修时，可同时召唤的犬只由2只增加至3只。	40d47073a9a8dee7b7a436a5ea62d42e021a8810673882c7ddd9237dc03704c3
 fallout4.esm	01E67F	AnimalFriend01	动物之友Ⅰ	与野兽沟通！用枪瞄准等级较低的动物，有机会安抚它。受训动物基础伤害+3，可召来鼹鼠或核子世界的辐射鼠，持续10分钟。	bf43730079feccea4c0ab2225536129b53622415140300e5d4df3814f2dd7bae
 fallout4.esm	04A0D9	AnimalFriend02	动物之友Ⅱ	可煽动已安抚的动物。受训动物基础伤害加成提高至6点，新增发光鼹鼠和核子世界的发光辐射鼠，召唤延长至15分钟。	03f4a148fbc250f5373cb2b78ecbdd36a6d2ca8096456c82d3749e7c74be3614
-fallout4.esm	1D2450	AnimalFriend03	动物之友Ⅲ	解锁动物大师专修，受训动物基础伤害加成提高至9点，召唤延长至20分钟。本级失去煽动能力，下一级才能下令。	887e7a30124d77473bcbc2db3b46dcf85236ece21c90f59ec230ade9ee2f9363
+fallout4.esm	1D2450	AnimalFriend03	动物之友Ⅲ	解锁动物大师专修，受训动物基础伤害加成提高至9点，召唤延长至20分钟。	887e7a30124d77473bcbc2db3b46dcf85236ece21c90f59ec230ade9ee2f9363
 z_horizon.esp	1249EB	AnimalFriend04	动物之友Ⅳ	可对已安抚的动物下令。受训动物基础伤害加成提高至12点，召唤延长至30分钟。	61909a0f710b1303ff3ae3e0d0d2c3c7c60a1a946d5014902e79ccaf0c74b822
 z_horizon.esp	124BEB	AnimalFriend05	动物之友Ⅴ	召唤延长至40分钟。拥有动物大师专修时，可同时召唤的动物由2只增加至3只。	8b4ea9311f7343ea39d7a322abed0f3703526604c836e3920cd92195b71c10df
 fallout4.esm	04D88D	LocalLeader01	地方领导者Ⅰ	大家都听你的！“领导”熟练度+20。达到20点可建立补给线。威尔逊有货运燃料时，可管理生产。	9610b1b4c367a62790f652d4459277d33c7ff86ccee4c616c2e5729f82cda0bd
@@ -219,7 +219,7 @@ fallout4.esm	11C7C6	TrainingAG09	敏捷训练	继续训练！敏捷再增加1点
 fallout4.esm	04A09F	Gunslinger01	枪侠Ⅰ	传承老西部的精神！非重型实弹手枪和霰弹枪的V.A.T.S.命中率+5%，部位伤害+10%。兼属步枪的武器不享受部位加成。	211c2648e20c91be17ea07e7c2718d6cec9c1c6eba2b51f25f8a4bcf558c10e7
 fallout4.esm	04A0A9	Gunslinger02	枪侠Ⅱ	部位伤害加成提高至20%，V.A.T.S.命中率加成提高至10%。	d6405eb7c5303a7b0da5be20783ccb1765a2c82547d45186f7ba21dc8f7c21a9
 fallout4.esm	04A0AA	Gunslinger03	枪侠Ⅲ	部位伤害加成提高至30%，解锁决斗者职业专修。	2b407e8646fc1abf7e8c6d887c10a54c04ce49c3865fed10eb0f464c50b14b52
-fallout4.esm	06FA1E	Gunslinger04	枪侠Ⅳ	拥有决斗者专修时，无镜非自动实弹手枪和霰弹枪的专修伤害加成由30%提高至40%。（升到本级后，原有的30%部位伤害加成疑似无效）	c97290e8df94354ce7cc74b58cf9ca55f85a213e6dce54b0dbd41f486aae2083
+fallout4.esm	06FA1E	Gunslinger04	枪侠Ⅳ	拥有决斗者专修时，无镜非自动实弹手枪和霰弹枪的专修伤害加成由30%提高至40%。	c97290e8df94354ce7cc74b58cf9ca55f85a213e6dce54b0dbd41f486aae2083
 fallout4.esm	04A0C5	Commando01	未来士兵Ⅰ	争取今天，成为未来士兵！非实弹的激光、等离子和其他能量武器部位伤害+10%，V.A.T.S.命中率+5%。	76a650ab486984feafa49636fb60877156fff6eead37a912922e48e1caee2c57
 fallout4.esm	04A0C6	Commando02	未来士兵Ⅱ	部位伤害加成提高至20%，V.A.T.S.命中率加成提高至10%。	5bbd1ed200875fad7f2ec6670f80ef29d2a052d788d9d8f80f6b779ba577f411
 fallout4.esm	04A0C7	Commando03	未来士兵Ⅲ	部位伤害加成提高至30%，解锁改造人职业专修。	ceba6bf1c1309eabb62e3009c64d347043c653438bbce0dead17841559a44d7a
@@ -263,7 +263,7 @@ fallout4.esm	04C929	MysteriousStranger01	神秘陌生人Ⅰ	他是谁？为什�
 fallout4.esm	1D2493	MysteriousStranger02	神秘陌生人Ⅱ	神秘陌生人现身的机会提高至12%。	59c6901c609c2fb06a79b4126f2793fd2beed5735592175bb76ab44922327617
 fallout4.esm	1D2494	MysteriousStranger03	神秘陌生人Ⅲ	神秘陌生人现身的机会提高至14%，他出手时还有25%的机会补充你的暴击条。	8bc0fc157f8517c9eeea6bb8e79ab82e0b35478ab11cabfae1ab90a428eb8cf7
 fallout4.esm	1D245E	IdiotSavant01	白痴学者Ⅰ	你才不笨！你只是……异于常人。获得经验时，有机会额外获得50%的经验值。智力越低，机会越大。	c9556a652918c34d10754366935f14d9dd50e70601fbb56b2c9accbadceca34f
-fallout4.esm	1D245F	IdiotSavant02	白痴学者Ⅱ	智力不超过9点时，额外获得50%经验的机会约为原来的两倍。智力超过9点时，不再触发。	bc159c525e9ee092a4d90df0a55b36253146fda32967ae65e993a89c0ce3d600
+fallout4.esm	1D245F	IdiotSavant02	白痴学者Ⅱ	额外获得50%经验的机会约为原来的两倍。	bc159c525e9ee092a4d90df0a55b36253146fda32967ae65e993a89c0ce3d600
 fallout4.esm	04D87A	BetterCriticals01	暴击强化Ⅰ	所有攻击的暴击率+3%，暴击伤害倍率+0.1。	3f5190353ccb797bf0e61fe83706ab50cb8683662c7e5d7411757a3f8fe9a90c
 fallout4.esm	065E03	BetterCriticals02	暴击强化Ⅱ	暴击率加成提高至6%，暴击伤害倍率加成提高至0.2。	9f391fa96f7955ed7a141108b510417ac6d1ed719720736e56a3d38a86ce6271
 fallout4.esm	04C91F	CriticalBanker01	暴击储蓄Ⅰ	你是沉得住气的战术家！可储存1次暴击，留到最需要时在V.A.T.S.中使用。暴击伤害倍率+0.1。	73e1adef9f81be6ff76bc05cff8718bf36ebaf6348cae671b35fc0e9ab1b3afe
