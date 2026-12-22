@@ -1,0 +1,7 @@
+set_project("HorizonHelpCN")
+set_version("1.1.1")
+target("HorizonHelpCN")
+    set_kind("phony")
+    on_build(function ()
+        os.execv(os.getenv("HELP_PYTHON"), {"-B", "patch.py", "build"})
+    end)
